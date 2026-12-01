@@ -11,12 +11,13 @@ thing you want to change:
 If you are unsure, open a question in the closest repository. Maintainers can
 move the discussion before implementation begins.
 
-Submitting city-data PRs from your own tool, script, or the GitHub web UI —
-without the official editors — is explicitly welcome. The machine contract
-(reason anchor, commit trailers, editing style, CI gates) is published in the
-[PR Exchange Contract](https://github.com/4dcitygml/tools/blob/main/docs/exchange-contract.md),
-and the practice repositories (`4dcitygml/sample-tokyo-station` and the other
-sample stations) serve as a sandbox for client developers.
+Proposals to city data may also come from your own tool or script instead of the
+official editors. A proposal is an issue in the city repository that carries your
+own commit; its form is published in the
+[exchange contract](https://github.com/4dcitygml/tools/blob/main/docs/exchange-contract.md).
+Pull requests in city repositories are opened by the city's people. The practice
+repositories (`4dcitygml/sample-tokyo-station` and the other sample stations) serve
+as a sandbox for client developers.
 
 ## Before submitting
 
