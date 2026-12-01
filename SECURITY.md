@@ -7,7 +7,7 @@ All private reports go through GitHub's
 also available in every 4dcitygml repository under Security → Report a
 vulnerability. Only maintainers can read submissions. Besides vulnerabilities,
 we accept privacy concerns, requests to remove sensitive material, and conduct
-reports there. The project has no public email address.
+reports there. Please send these reports through this form.
 
 ## Reporting a vulnerability
 
